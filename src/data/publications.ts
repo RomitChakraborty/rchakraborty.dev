@@ -16,6 +16,24 @@ export interface Publication {
 export const publicationsData: Publication[] = [
   // --- PREPRINTS & IN PREPARATION ---
   {
+    id: "kqbeck-solids-arxiv-2026",
+    title: "Quantum Boltzmann Equation for Static Correlation in Crystalline Solids",
+    authors: "Chakraborty, R.",
+    journal: "arXiv:2612.03652 [cond-mat.str-el, cond-mat.mtrl-sci, physics.chem-ph]",
+    year: 2026,
+    category: "submitted",
+    arxiv: "2612.03652",
+    doi: "10.48550/arXiv.2612.03652",
+    bibtex: `@article{chakraborty2026kqbeck,
+  title={Quantum Boltzmann Equation for Static Correlation in Crystalline Solids},
+  author={Chakraborty, Romit},
+  journal={arXiv preprint arXiv:2612.03652},
+  year={2026},
+  doi={10.48550/arXiv.2612.03652}
+}`,
+    abstract: "Extends Quantum Boltzmann Equation with Cumulant Kernel Closure (k-Q-BECK) to periodic crystalline solids across the Brillouin zone, resolving strong static correlation in graphene Dirac cones, correlated oxides, and point defects without manual active-space selection."
+  },
+  {
     id: "qbeck-arxiv-2026",
     title: "Quantum Boltzmann Equation for Static Correlation with Cumulant Kernel Closure",
     authors: "Chakraborty, R.",
@@ -62,20 +80,6 @@ export const publicationsData: Publication[] = [
   title={Hardware Resource Compilation for Active-Space Driven Fault-Tolerant Quantum Simulation},
   author={Chakraborty, Romit},
   journal={PRX Quantum (In Preparation)},
-  year={2026}
-}`
-  },
-  {
-    id: "quantum-fluid-tbdr-2026",
-    title: "Rendering the Quantum Fluid: Mapping Phase-Space Electronic Structure to Tile-Based Deferred Shading",
-    authors: "Chakraborty, R.",
-    journal: "Technical Brief, Point Reyes Sound, Inc.",
-    year: 2026,
-    category: "submitted",
-    bibtex: `@techreport{chakraborty2026tbdr,
-  title={Rendering the Quantum Fluid: Mapping Phase-Space Electronic Structure to Tile-Based Deferred Shading},
-  author={Chakraborty, Romit},
-  institution={Point Reyes Sound, Inc.},
   year={2026}
 }`
   },

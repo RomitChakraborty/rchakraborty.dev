@@ -14,6 +14,25 @@ export interface PublishedPaper {
 
 export const publishedPapers: PublishedPaper[] = [
   {
+    id: "kqbeck-solids-arxiv-2026",
+    title: "Quantum Boltzmann Equation for Static Correlation in Crystalline Solids",
+    authors: "Chakraborty, R.",
+    journal: "arXiv:2612.03652 [cond-mat.str-el, cond-mat.mtrl-sci, physics.chem-ph]",
+    year: 2026,
+    doi: "10.48550/arXiv.2612.03652",
+    domain: "qbe",
+    url: "https://arxiv.org/abs/2612.03652",
+    summary: "Extends Quantum Boltzmann Equation with Cumulant Kernel Closure (k-Q-BECK) to periodic crystalline solids across the Brillouin zone, resolving strong static correlation in graphene Dirac cones, Mott-insulating oxides, and point defects without manual active-space selection.",
+    bibtex: `@article{chakraborty2026kqbeck,
+  title={Quantum Boltzmann Equation for Static Correlation in Crystalline Solids},
+  author={Chakraborty, Romit},
+  journal={arXiv preprint arXiv:2612.03652},
+  year={2026},
+  doi={10.48550/arXiv.2612.03652},
+  url={https://arxiv.org/abs/2612.03652}
+}`
+  },
+  {
     id: "qbeck-arxiv-2026",
     title: "Quantum Boltzmann Equation for Static Correlation with Cumulant Kernel Closure",
     authors: "Chakraborty, R.",
