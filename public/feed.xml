@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Romit Chakraborty, Ph.D. — Publications &amp; Research</title>
+    <link>https://rchakraborty.dev/</link>
+    <description>Recent peer-reviewed articles, preprints, and Quantum Boltzmann electronic-structure research by Romit Chakraborty, Ph.D., Founder &amp; CEO of Point Reyes Sound, Inc.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <atom:link href="https://rchakraborty.dev/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Quantum Boltzmann Equation for Static Correlation in Crystalline Solids (arXiv:2612.03652)</title>
+      <link>https://www.pointreyessound.com/research/kqbeck</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03652</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Romit Chakraborty (2026). Periodic Bloch-space cumulant-kernel transport across crystalline silicon, graphene Dirac cones, diamond spin defects, and antiferromagnetic NiO in O(N_k N³) time.</description>
+    </item>
+
+    <item>
+      <title>Quantum Boltzmann Equation for Static Correlation with Cumulant Kernel Closure (arXiv:2611.17245)</title>
+      <link>https://www.pointreyessound.com/research/qbeck</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17245</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Romit Chakraborty (2026). Autonomous zero-temperature BBGKY cumulant-kernel closure in empirical O(N^2.98) runtime and under 29 MB working memory at 300 atomic orbitals.</description>
+    </item>
+
+    <item>
+      <title>Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities (Accepted, J. Chem. Phys. 2026)</title>
+      <link>https://www.pointreyessound.com/research/qbe-scf</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2608.14979</guid>
+      <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Romit Chakraborty (2026). Accepted for publication in The Journal of Chemical Physics (Special Collection on Emerging Investigators); arXiv:2608.14979.</description>
+    </item>
+  </channel>
+</rss>
