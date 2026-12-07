@@ -1,40 +1,10 @@
-# robots.txt for Romit Chakraborty
+# robots.txt for Romit Chakraborty, Ph.D.
 # https://rchakraborty.dev
 
 User-agent: *
 Allow: /
 Allow: /cv.pdf
-Allow: /Resume_Oct_1_2026.pdf
 Allow: /llms.txt
 Allow: /llms-full.txt
-
-# Search Engine Crawlers
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# AI Search Engine & LLM Crawlers
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Anthropic-AI
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
 
 Sitemap: https://rchakraborty.dev/sitemap.xml
