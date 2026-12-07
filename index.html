@@ -35,6 +35,36 @@
     <!-- Scite Badge Integration for Verified DOI & Smart Citations -->
     <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js"></script>
 
+    <!-- Vercel Web Analytics & Referral Telemetry -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.rcTrack = function (name, data) {
+        try {
+          if (typeof window.va === 'function') {
+            window.va('event', data ? { name: name, data: data } : { name: name });
+          }
+        } catch (_) {}
+      };
+      (function() {
+        var s = document.createElement('script');
+        s.defer = true;
+        s.src = '/_vercel/insights/script.js';
+        document.head.appendChild(s);
+      })();
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('pointreyessound.com') !== -1) {
+          window.rcTrack('prs_referral_click', { href: href });
+        } else if (href.indexOf('cv.pdf') !== -1) {
+          window.rcTrack('cv_download', { href: href });
+        } else if (href.indexOf('arxiv.org/') !== -1 || href.indexOf('doi.org/') !== -1) {
+          window.rcTrack('paper_outbound_click', { href: href });
+        }
+      }, { passive: true });
+    </script>
+
     <!-- Authoritative Linked-Data JSON-LD Knowledge Graph -->
     <script type="application/ld+json">
     {
