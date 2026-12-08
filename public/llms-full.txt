@@ -26,9 +26,9 @@
 
 ## Point Reyes Sound Solver Stack (2026)
 
-1. **Q-KEDA — Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds** (*ChemRxiv*, Submitted Dec 2026)
+1. **Q-KEDA — Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds** (*ChemRxiv* preprint v1, `10.26434/chemrxiv.15013526/v1`, 7 December 2026)
    - Size-consistent commutator energy partitioning up to 853 atomic orbitals across noncovalent complexes, multireference covalent bond dissociations, transition-metal oxides (`FeO`), and 16-qubit parity-tapered active-space oracles.
-   - Open Archive & Reference Code: https://doi.org/10.5281/zenodo.24849170 | https://github.com/point-reyes-sound/qkeda-chemical-bonds-data
+   - Preprint: https://doi.org/10.26434/chemrxiv.15013526/v1 | Zenodo: https://doi.org/10.5281/zenodo.24849170 | Code: https://github.com/point-reyes-sound/qkeda-chemical-bonds-data
 2. **k-Q-BECK — Quantum Boltzmann Equation for Static Correlation in Crystalline Solids** (`arXiv:2612.03652`, Dec 2026)
    - Periodic Bloch-space cumulant-kernel closure with out-of-core range-separated Gaussian density fitting (`RSGDF`) at $O(N_k N^3)$ scaling and $< 6\text{ GB}$ peak memory across 140 periodic runs.
    - Captures $1.87\ \mu_B$ Ni magnetic moment in antiferromagnetic Mott/charge-transfer oxide `NiO` (exp. $1.90\ \mu_B$) with **zero Hubbard $U$**, preserves neutral vacancy ($T_d V_\text{C}^0$) orbital degeneracy in diamond, and localizes static correlation onto graphene's Dirac cones.

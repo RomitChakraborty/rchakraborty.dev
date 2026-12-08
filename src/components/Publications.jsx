@@ -145,7 +145,11 @@ export default function Publications({ selectedDomain, onDomainChange }) {
                       rel="noopener noreferrer" 
                       className="paper-action-link primary-article-link"
                     >
-                      {paper.url.includes('arxiv.org') ? 'arXiv Preprint' : 'View Article'} <span className="ext-arrow">↗</span>
+                      {paper.url.includes('arxiv.org')
+                        ? 'arXiv Preprint'
+                        : paper.doi?.includes('chemrxiv')
+                          ? 'ChemRxiv Preprint'
+                          : 'View Article'} <span className="ext-arrow">↗</span>
                     </a>
 
                     {paper.doi && (

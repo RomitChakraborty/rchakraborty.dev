@@ -5,8 +5,16 @@
     <link>https://rchakraborty.dev/</link>
     <description>Recent peer-reviewed articles, preprints, and Quantum Boltzmann electronic-structure research by Romit Chakraborty, Ph.D., Founder &amp; CEO of Point Reyes Sound, Inc.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:00:00 GMT</lastBuildDate>
     <atom:link href="https://rchakraborty.dev/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds (ChemRxiv)</title>
+      <link>https://doi.org/10.26434/chemrxiv.15013526/v1</link>
+      <guid isPermaLink="true">https://doi.org/10.26434/chemrxiv.15013526/v1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Romit Chakraborty (2026). Coherence-preserving, size-consistent chemical bond energy decomposition from stationary quantum Boltzmann commutators across noncovalent complexes (up to 853 AOs), multireference covalent bonds, and relativistic FeO.</description>
+    </item>
 
     <item>
       <title>Quantum Boltzmann Equation for Static Correlation in Crystalline Solids (arXiv:2612.03652)</title>
