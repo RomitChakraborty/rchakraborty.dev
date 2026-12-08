@@ -56,12 +56,6 @@ export const researchPillars: ResearchPillar[] = [
         type: "pod",
         url: "https://pointreyessound.com",
         badge: "Pod"
-      },
-      {
-        label: "Point Reyes Sound — Seed Diligence Portal",
-        type: "pod",
-        url: "https://pointreyessound.com#investors",
-        badge: "Diligence"
       }
     ]
   },
