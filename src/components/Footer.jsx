@@ -34,7 +34,7 @@ export default function Footer({ onOpenCV }) {
                 href="/cv.pdf" 
                 download="Romit_Chakraborty_CV.pdf"
                 className="footer-cv-btn footer-cv-download-btn"
-                title="Download complete 4-page Curriculum Vitae (PDF)"
+                title="Download complete 3-page Curriculum Vitae (PDF)"
               >
                 Download CV <span className="download-arrow">↓</span>
               </a>
@@ -43,7 +43,7 @@ export default function Footer({ onOpenCV }) {
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="footer-cv-btn"
-                title="Open complete 4-page Curriculum Vitae (PDF)"
+                title="Open complete 3-page Curriculum Vitae (PDF)"
               >
                 Curriculum Vitae <span className="ext-arrow">↗</span>
               </a>

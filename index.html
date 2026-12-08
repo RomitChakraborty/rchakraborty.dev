@@ -5,7 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Romit Chakraborty | Founder &amp; CEO, Point Reyes Sound</title>
-    <meta name="description" content="Romit Chakraborty, Ph.D. — Founder &amp; CEO of Point Reyes Sound, Inc., building deterministic O(N³) Quantum Boltzmann solvers (QBE-SCF, Q-BECK, k-Q-BECK) for molecules, crystalline solids, and semiconductor TCAD." />
+    <meta name="description" content="Romit Chakraborty, Ph.D. — Founder &amp; CEO of Point Reyes Sound, Inc., building deterministic O(N³) Quantum Boltzmann solvers (QBE-SCF, Q-BECK, k-Q-BECK, Q-KEDA) for molecules, crystalline solids, and semiconductor TCAD." />
     <meta name="keywords" content="Romit Chakraborty, Point Reyes Sound, Quantum Boltzmann Solvers, Quantum Boltzmann Equation, QBE-SCF, Q-BECK, k-Q-BECK, Q-KEDA, Crystalline Solids, Semiconductor TCAD, Strongly Correlated Electrons, Reduced Density Matrix, University of Chicago, UC Berkeley, Lawrence Berkeley National Laboratory, PsiQuantum, Martin Head-Gordon, David Mazziotti" />
     <meta name="author" content="Romit Chakraborty" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -60,7 +60,7 @@
           window.rcTrack('prs_referral_click', { href: href });
         } else if (href.indexOf('cv.pdf') !== -1) {
           window.rcTrack('cv_download', { href: href });
-        } else if (href.indexOf('arxiv.org/') !== -1 || href.indexOf('doi.org/') !== -1) {
+        } else if (href.indexOf('arxiv.org/') !== -1 || href.indexOf('doi.org/') !== -1 || href.indexOf('chemrxiv.org/') !== -1) {
           window.rcTrack('paper_outbound_click', { href: href });
         }
       }, { passive: true });
@@ -97,7 +97,7 @@
           "mainEntity": {
             "@id": "https://rchakraborty.dev#person"
           },
-          "dateModified": "2026-12-06"
+          "dateModified": "2026-12-08"
         },
         {
           "@type": "Person",
@@ -252,7 +252,7 @@
           "url": "https://www.pointreyessound.com/",
           "logo": "https://www.pointreyessound.com/PRS_logo_v2.jpeg",
           "slogan": "Quantum Boltzmann Solvers for Molecules & Materials",
-          "description": "Point Reyes Sound builds best-in-class deterministic O(N³) Quantum Boltzmann solvers (QBE-SCF, Q-BECK, k-Q-BECK) for strongly correlated molecules, crystalline solids, spin defects, and semiconductor TCAD.",
+          "description": "Point Reyes Sound builds best-in-class deterministic O(N³) Quantum Boltzmann solvers (QBE-SCF, Q-BECK, k-Q-BECK, Q-KEDA) for strongly correlated molecules, crystalline solids, spin defects, and semiconductor TCAD.",
           "founder": {
             "@id": "https://rchakraborty.dev#person"
           },
@@ -266,6 +266,21 @@
             "https://www.linkedin.com/company/point-reyes-sound/",
             "https://github.com/point-reyes-sound"
           ]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://www.pointreyessound.com/#preprint-chemrxiv-15013526-v1",
+          "headline": "Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds",
+          "identifier": "10.26434/chemrxiv.15013526/v1",
+          "url": "https://doi.org/10.26434/chemrxiv.15013526/v1",
+          "sameAs": "https://doi.org/10.26434/chemrxiv.15013526/v1",
+          "datePublished": "2026-12-07",
+          "isBasedOn": [
+            "https://doi.org/10.5281/zenodo.24849170",
+            "https://github.com/point-reyes-sound/qkeda-chemical-bonds-data"
+          ],
+          "author": { "@id": "https://rchakraborty.dev#person" },
+          "publisher": { "@id": "https://www.pointreyessound.com/#organization" }
         },
         {
           "@type": "ScholarlyArticle",
@@ -318,6 +333,7 @@
             <a href="https://rchakraborty.dev/cv.pdf">Curriculum Vitae (PDF)</a> &bull;
             <a href="https://www.pointreyessound.com/">Point Reyes Sound</a> &bull;
             <a href="https://www.pointreyessound.com/demo">Gate-Oxide TCAD Demo</a> &bull;
+            <a href="https://doi.org/10.26434/chemrxiv.15013526/v1">Q-KEDA (ChemRxiv 2026)</a> &bull;
             <a href="https://www.pointreyessound.com/research/kqbeck">k-Q-BECK (arXiv:2612.03652)</a> &bull;
             <a href="https://www.pointreyessound.com/research/qbeck">Q-BECK (arXiv:2611.17245)</a> &bull;
             <a href="https://www.pointreyessound.com/research/qbe-scf">QBE-SCF (J. Chem. Phys. 2026)</a> &bull;
@@ -355,7 +371,7 @@
           <section>
             <h2>Featured 2026 Point Reyes Sound Publications</h2>
             <ul>
-              <li><strong>Q-KEDA (ChemRxiv Submitted, 2026):</strong> Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds (Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.24849170">10.5281/zenodo.24849170</a>)</li>
+              <li><strong>Q-KEDA (ChemRxiv, 2026):</strong> <a href="https://doi.org/10.26434/chemrxiv.15013526/v1">Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds</a> (DOI: <a href="https://doi.org/10.26434/chemrxiv.15013526/v1">10.26434/chemrxiv.15013526/v1</a>; Zenodo: <a href="https://doi.org/10.5281/zenodo.24849170">10.5281/zenodo.24849170</a>; Code: <a href="https://github.com/point-reyes-sound/qkeda-chemical-bonds-data">GitHub</a>)</li>
               <li><strong>k-Q-BECK (arXiv:2612.03652, 2026):</strong> <a href="https://arxiv.org/abs/2612.03652">Quantum Boltzmann Equation for Static Correlation in Crystalline Solids</a></li>
               <li><strong>Q-BECK (Under review, J. Chem. Theory Comput., arXiv:2611.17245, 2026):</strong> <a href="https://arxiv.org/abs/2611.17245">Quantum Boltzmann Equation for Static Correlation with Cumulant Kernel Closure</a></li>
               <li><strong>QBE-SCF (Accepted, J. Chem. Phys. Special Collection on Emerging Investigators, arXiv:2608.14979, 2026):</strong> <a href="https://arxiv.org/abs/2608.14979">Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities</a></li>

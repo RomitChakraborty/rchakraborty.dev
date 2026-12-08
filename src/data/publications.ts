@@ -16,6 +16,24 @@ export interface Publication {
 export const publicationsData: Publication[] = [
   // --- PREPRINTS & IN PREPARATION ---
   {
+    id: "qkeda-chemrxiv-2026",
+    title: "Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds",
+    authors: "Chakraborty, R.",
+    journal: "ChemRxiv · 10.26434/chemrxiv.15013526/v1",
+    year: 2026,
+    category: "submitted",
+    doi: "10.26434/chemrxiv.15013526/v1",
+    bibtex: `@article{chakraborty2026qkeda,
+  title={Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds},
+  author={Chakraborty, Romit},
+  journal={ChemRxiv preprint},
+  year={2026},
+  doi={10.26434/chemrxiv.15013526/v1},
+  url={https://doi.org/10.26434/chemrxiv.15013526/v1}
+}`,
+    abstract: "Formulates a coherence-preserving, size-consistent energy decomposition analysis (Q-KEDA) from stationary Löwdin-basis commutators of the first quantum Boltzmann equation, partitioning covalent, multireference, and noncovalent bonds up to 853 atomic orbitals without fragment-localizing projectors."
+  },
+  {
     id: "kqbeck-solids-arxiv-2026",
     title: "Quantum Boltzmann Equation for Static Correlation in Crystalline Solids",
     authors: "Chakraborty, R.",
@@ -61,11 +79,12 @@ export const publicationsData: Publication[] = [
     arxiv: "2608.14979",
     doi: "10.48550/arXiv.2608.14979",
     bibtex: `@article{chakraborty2026qbescf,
-  title={Quantum Boltzmann Equation Self-Consistent-Field Method for Entropic Regularization of Mean-Field Singularities near Conical Intersections},
+  title={Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities},
   author={Chakraborty, Romit},
-  journal={arXiv preprint arXiv:2608.14979},
+  journal={J. Chem. Phys. (Accepted)},
   year={2026},
-  doi={10.48550/arXiv.2608.14979}
+  doi={10.48550/arXiv.2608.14979},
+  note={arXiv:2608.14979}
 }`,
     abstract: "We introduce a Quantum Boltzmann Equation self-consistent-field (QBE-SCF) framework that propagates the one-electron reduced density matrix via a Bhatnagar-Gross-Krook (BGK) collision operator. QBE-SCF achieves entropic regularization across mean-field singularities near electronic degeneracies."
   },
