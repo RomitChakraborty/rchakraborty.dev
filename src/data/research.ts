@@ -62,7 +62,7 @@ export const researchPillars: ResearchPillar[] = [
   {
     id: "agentic-ai",
     categoryKey: "ai",
-    title: "Agentic AI",
+    title: "AI",
     subtitle: "Multimodal Foundation Models, LoRA Adaptations & Automated Orbital Recognition",
     statusTag: "● Research Grant (Microsoft Azure)",
     statusType: "grant",
