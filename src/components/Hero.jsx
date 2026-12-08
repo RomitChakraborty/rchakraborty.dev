@@ -88,7 +88,7 @@ export default function Hero({ onSelectPillar, onOpenCV }) {
             </p>
 
             <p className="hero-bio" style={{ marginBottom: 0 }}>
-              I enjoy building extensions to solutions in the natural sciences by programming <a href={profileData.links.prsInteractive} target="_blank" rel="noopener noreferrer">multimodal large language models</a>.
+              I enjoy building extensions to solutions in the natural sciences by programming <a href={profileData.links.prsWorlds} target="_blank" rel="noopener noreferrer">world models</a>.
             </p>
           </div>
         </div>

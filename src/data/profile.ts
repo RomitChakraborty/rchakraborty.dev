@@ -16,6 +16,7 @@ export const profileData = {
     prsDiligence: "https://www.pointreyessound.com/#research",
     prsDeck: "https://www.pointreyessound.com/public-deck",
     prsInteractive: "https://www.pointreyessound.com/demo",
+    prsWorlds: "https://www.pointreyessound.com/worlds",
     prsExecutivePdf: "https://www.pointreyessound.com/Point_Reyes_Sound_Executive_Overview.pdf",
     prsLinkedin: "https://www.linkedin.com/company/point-reyes-sound/",
     prsCrunchbase: "https://www.crunchbase.com/organization/point-reyes-sound-inc-4399",
