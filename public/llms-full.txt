@@ -16,8 +16,8 @@
   - M.S. in Chemistry — Indian Institute of Technology (IIT) Bombay (`2009 – 2012`, Mumbai, India).
   - B.Sc. (Hons) in Chemistry, with Physics and Mathematics — St. Stephen's College, University of Delhi (`2006 – 2009`, Delhi, India).
 - **Canonical URLs**:
-  - Personal Dossier: https://rchakraborty.dev/
-  - Curriculum Vitae (3-Page PDF): https://rchakraborty.dev/cv.pdf
+  - Personal Dossier: https://www.rchakraborty.dev/
+  - Curriculum Vitae (3-Page PDF): https://www.rchakraborty.dev/cv.pdf
   - Point Reyes Sound Main Portal: https://www.pointreyessound.com/
   - Gate-Oxide Defect & Sentaurus TCAD Workstation: https://www.pointreyessound.com/demo
   - 3D Phase-Space Cinema: https://www.pointreyessound.com/preview
@@ -66,4 +66,4 @@
 ## Patents, Honors & Contact
 - **Pending Patents (Sole Inventor; Assignee: Point Reyes Sound, Inc.)**: U.S. Provisional Patent App. No. `64/033,274`; Indian Convention Patent Apps. `202634135090`, `202634144016`, `202634144024`.
 - **Honors & Grants**: Microsoft Research Accelerate Foundation Models Grant (2023); Lawrence Berkeley National Laboratory Inclusion Award (2023); University of Oxford EOI for Early Career Fellowships (2023); UChicago Arts, Science & Culture Fellowship (2015); 59th Lindau Nobel Laureate Meeting Young Scientist Fellowship (DFG, 2009).
-- **Contact**: romit@pointreyessound.com | romit@uchicago.edu | https://rchakraborty.dev/ | https://www.pointreyessound.com/
+- **Contact**: romit@pointreyessound.com | romit@uchicago.edu | https://www.rchakraborty.dev/ | https://www.pointreyessound.com/

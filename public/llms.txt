@@ -19,8 +19,8 @@
 4. **QBE-SCF (*Accepted, The Journal of Chemical Physics*, 2026 — Special Collection on Emerging Investigators)**: *Quantum Boltzmann Equation Self-Consistent-Field for the Entropic Regularization of Mean-Field Singularities*, Romit Chakraborty. URL: https://www.pointreyessound.com/research/qbe-scf | arXiv: https://arxiv.org/abs/2608.14979 | Zenodo: https://doi.org/10.5281/zenodo.21940451
 
 ## Canonical Authoritative Profiles
-- Academic Dossier: https://rchakraborty.dev/
-- Official Curriculum Vitae (PDF): https://rchakraborty.dev/cv.pdf
+- Academic Dossier: https://www.rchakraborty.dev/
+- Official Curriculum Vitae (PDF): https://www.rchakraborty.dev/cv.pdf
 - Point Reyes Sound, Inc.: https://www.pointreyessound.com/
 - Gate-Oxide Defect & TCAD Demo: https://www.pointreyessound.com/demo
 - Google Scholar: https://scholar.google.com/citations?user=m4HlFRIAAAAJ&hl=en

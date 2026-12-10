@@ -2,11 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Romit Chakraborty, Ph.D. — Publications &amp; Research</title>
-    <link>https://rchakraborty.dev/</link>
+    <link>https://www.rchakraborty.dev/</link>
     <description>Recent peer-reviewed articles, preprints, and Quantum Boltzmann electronic-structure research by Romit Chakraborty, Ph.D., Founder &amp; CEO of Point Reyes Sound, Inc.</description>
     <language>en-us</language>
     <lastBuildDate>Tue, 08 Dec 2026 20:00:00 GMT</lastBuildDate>
-    <atom:link href="https://rchakraborty.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.rchakraborty.dev/feed.xml" rel="self" type="application/rss+xml" />
 
     <item>
       <title>Quantum Kinetic Energy Decomposition Analysis of Chemical Bonds (ChemRxiv)</title>

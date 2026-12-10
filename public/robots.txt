@@ -1,5 +1,5 @@
 # robots.txt for Romit Chakraborty, Ph.D.
-# https://rchakraborty.dev
+# https://www.rchakraborty.dev
 
 User-agent: *
 Allow: /
@@ -7,4 +7,4 @@ Allow: /cv.pdf
 Allow: /llms.txt
 Allow: /llms-full.txt
 
-Sitemap: https://rchakraborty.dev/sitemap.xml
+Sitemap: https://www.rchakraborty.dev/sitemap.xml
