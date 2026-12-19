@@ -89,34 +89,6 @@ export const publicationsData: Publication[] = [
     abstract: "We introduce a Quantum Boltzmann Equation self-consistent-field (QBE-SCF) framework that propagates the one-electron reduced density matrix via a Bhatnagar-Gross-Krook (BGK) collision operator. QBE-SCF achieves entropic regularization across mean-field singularities near electronic degeneracies."
   },
   {
-    id: "ftqc-prx-quantum-2026",
-    title: "Hardware Resource Compilation for Active-Space Driven Fault-Tolerant Quantum Simulation",
-    authors: "Chakraborty, R.",
-    journal: "Technical Brief / In Preparation for PRX Quantum",
-    year: 2026,
-    category: "submitted",
-    bibtex: `@article{chakraborty2026ftqc,
-  title={Hardware Resource Compilation for Active-Space Driven Fault-Tolerant Quantum Simulation},
-  author={Chakraborty, Romit},
-  journal={PRX Quantum (In Preparation)},
-  year={2026}
-}`
-  },
-  {
-    id: "qbe-entrainment-jctc-2026",
-    title: "The Quantum Boltzmann Entrainment Tensor: A Hessian-Free Framework for Multireference Orbital Optimization",
-    authors: "Chakraborty, R.",
-    journal: "In Preparation for JCTC",
-    year: 2026,
-    category: "submitted",
-    bibtex: `@article{chakraborty2026entrainment,
-  title={The Quantum Boltzmann Entrainment Tensor: A Hessian-Free Framework for Multireference Orbital Optimization},
-  author={Chakraborty, Romit},
-  journal={J. Chem. Theory Comput. (In Preparation)},
-  year={2026}
-}`
-  },
-  {
     id: "crystalline-ps-lbm-prl-2026",
     title: "Crystalline Phase-Space Lattice Boltzmann Method: k-Space Generalization of Entropic Regularization in Periodic Solids",
     authors: "Chakraborty, R.",
