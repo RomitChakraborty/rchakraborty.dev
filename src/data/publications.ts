@@ -89,6 +89,54 @@ export const publicationsData: Publication[] = [
     abstract: "We introduce a Quantum Boltzmann Equation self-consistent-field (QBE-SCF) framework that propagates the one-electron reduced density matrix via a Bhatnagar-Gross-Krook (BGK) collision operator. QBE-SCF achieves entropic regularization across mean-field singularities near electronic degeneracies."
   },
   {
+    id: "quantum-fluid-tbdr-2026",
+    title: "Rendering the Quantum Fluid: Mapping Phase-Space Electronic Structure to Tile-Based Deferred Shading",
+    authors: "Chakraborty, R.",
+    journal: "Point Reyes Sound Technical Whitepaper PRS-TR-2026-02",
+    year: 2026,
+    category: "submitted",
+    pdfUrl: "https://www.pointreyessound.com/papers/rendering-the-quantum-fluid-tbdr.pdf",
+    bibtex: `@techreport{chakraborty2026tbdr,
+  title={Rendering the Quantum Fluid: Mapping Phase-Space Electronic Structure to Tile-Based Deferred Shading},
+  author={Chakraborty, Romit},
+  institution={Point Reyes Sound, Inc.},
+  number={PRS-TR-2026-02},
+  year={2026}
+}`
+  },
+  {
+    id: "qbe-entrainment-jctc-2026",
+    title: "The Quantum Boltzmann Entrainment Tensor: A Hessian-Free Framework for Multireference Orbital Optimization",
+    authors: "Chakraborty, R.",
+    journal: "Point Reyes Sound Technical Report PRS-TR-2026-01 / In Preparation for JCTC",
+    year: 2026,
+    category: "submitted",
+    pdfUrl: "https://www.pointreyessound.com/papers/quantum-boltzmann-entrainment-tensor-qbet.pdf",
+    bibtex: `@techreport{chakraborty2026entrainment,
+  title={The Quantum Boltzmann Entrainment Tensor: A Hessian-Free Framework for Multireference Orbital Optimization},
+  author={Chakraborty, Romit},
+  institution={Point Reyes Sound, Inc.},
+  number={PRS-TR-2026-01},
+  year={2026}
+}`
+  },
+  {
+    id: "ftqc-prx-quantum-2026",
+    title: "Quantum Resource Estimation: Hardware Resource Compilation for Active-Space Driven Fault-Tolerant Quantum Simulation",
+    authors: "Chakraborty, R.",
+    journal: "Point Reyes Sound Technical Whitepaper PRS-TR-2026-03",
+    year: 2026,
+    category: "submitted",
+    pdfUrl: "https://www.pointreyessound.com/papers/hardware-resource-compilation-ftqc.pdf",
+    bibtex: `@techreport{chakraborty2026ftqc,
+  title={Quantum Resource Estimation: Hardware Resource Compilation for Active-Space Driven Fault-Tolerant Quantum Simulation},
+  author={Chakraborty, Romit},
+  institution={Point Reyes Sound, Inc.},
+  number={PRS-TR-2026-03},
+  year={2026}
+}`
+  },
+  {
     id: "crystalline-ps-lbm-prl-2026",
     title: "Crystalline Phase-Space Lattice Boltzmann Method: k-Space Generalization of Entropic Regularization in Periodic Solids",
     authors: "Chakraborty, R.",
